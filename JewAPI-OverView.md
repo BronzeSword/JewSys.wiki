@@ -21,30 +21,35 @@ application/json . Content-Type 的charset 默认设置为 UTF-8,不支持其
 
 ## Meta
 Meta是用来解释响应的额外信息的。如果一切顺利，你只会看到一个code的key，value为200.如果出现问题，你会获得一个如下的响应：
-> {
->   "meta": {
->     "code": 401,
->     "message": "Invalid API key.",
-> 	"details": [],
->     "retryable": false
->   },
->   "data": {}
-> }
+<pre>
+ {
+   "meta": {
+     "code": 401,
+     "message": "Invalid API key.",
+ 	"details": [],
+     "retryable": false
+   },
+   "data": {}
+ }
+</pre>
+
 
 ## DATA
 Data是响应里的最重要的信息，在这里，你会找到你希望请求的数据。
 以下是获得产品的例子 GET /Products
-> {
->   "meta": {
->     "code": 200
->   },
->   "data": {
->     "products": [
->       {
->         ...
->         ...
->         ...
->       }
->     ]
->   }
-> }
+<pre>
+ {
+   "meta": {
+     "code": 200
+   },
+   "data": {
+     "products": [
+       {
+         ...
+         ...
+         ...
+       }
+     ]
+   }
+ }
+</pre>
