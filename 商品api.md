@@ -6,6 +6,8 @@ keyword 可缺省 string 关键字
 orderby 可缺省 string  按哪个排序,值只能取price或 updated_at
 sort    可缺省 string  排序方式 值只能取asc 正序或desc倒序
 limit   可缺省 int  一次请求多少条记录。缺省则返回所有
+subtype_id 可缺省 int 子類型的id名
+
 next_token string  可缺省 缺省为第一页。有值为下一頁。
 
 </pre>
