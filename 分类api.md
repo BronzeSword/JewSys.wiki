@@ -1,4 +1,4 @@
-### 获得所有分类 GET /api/type/get <bt>
+### 获得所有分类 GET /v1/type/get <bt>
 
 响应：
 <pre>
