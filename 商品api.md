@@ -46,3 +46,30 @@ next_token string 如为null，表示已经列完所有记录。如有值，请�
     }
 }
 </pre>
+
+## 获得單個商品 GET /v1/product/get/:id
+### 响应
+#### 参数
+<pre>
+ {
+    "meta": {
+        "code": 200
+    },
+    "data": {
+        "sliders": [
+            {
+                "name": "圖片標題",
+                "img": "www.123.com/123.png"
+            },
+            {
+                "name": "圖片標題",
+                "img": "www.123.com/123.png"
+            }
+        ],
+        "name": "產品名字",
+        "code": "產品編號",
+        "price": "產品價格",
+        "description": "產品描述"
+    }
+}
+</pre>
