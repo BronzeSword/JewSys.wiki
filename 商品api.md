@@ -23,7 +23,15 @@ next_token string  可缺省 缺省为第一页。有值为下一頁。
 
 ### 响应
 #### 参数
-next_token string 如为null，表示已经列完所有记录。如有值，请保存到前端，下次发送请求时带上以继续拿没返回的数据
+<table>
+<tr><th>参数</th><th>format</th><th>description</th>
+<tr>
+<td>next_token</td><td>string</td><td>如为null，表示已经列完所有记录。如有值，请保存到前端，下次发送请求时带上以继续拿没返回的数据</td>
+<td>price</td><td>decimal</td><td>小数点2为的商品价格</td>
+<td>price_text</td><td>string</td><td>前端显示的价格文字</td>
+
+</tr>
+</table>
 <pre>
  {
     "meta": {
@@ -36,13 +44,16 @@ next_token string 如为null，表示已经列完所有记录。如有值，请�
                 "id": 1,
                 "name": "产品名字",
                 "img": "http:www.xxx.com/public/img/123.png",
-                "price": 22.04
+                "price": 22.04,
+                "price_text":"￥22.04"
             },
             {
                 "id": 2,
                 "name": "头套",
                 "img": "http:www.xxx.com/public/img/123.png",
-                "price": 120
+                "price": 120.00,
+                "price_text":"￥120.00"
+
             }
         ]
     }
