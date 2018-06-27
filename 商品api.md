@@ -1,4 +1,4 @@
-## 获得所有商品 GET /v1/type/get <bt>
+## 获得所有商品 GET /v1/product/get <bt>
 ### 请求
 #### 参数
 <pre>
