@@ -8,9 +8,8 @@
 * Sandbox : http://xxx.com/v1
 * Production: http://xxx.com/v1
 ### 请求头(Request Header)
-所有的API请求需要带一个jew-api-key 用来获取拿到使用JewAPI的授权。把Your_API_KEY替换成你自己的key，所有请求的Content-Type 应该为
+所有请求的Content-Type 应该为
 application/json . Content-Type 的charset 默认设置为 UTF-8,不支持其他encoding
-* jew-api-key: YOUR_API_KEY
 * Content-Type: application/json
 ### 请求主体(Request Body)
 所有的请求和响应都为JSON格式
