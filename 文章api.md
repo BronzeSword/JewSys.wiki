@@ -1,4 +1,4 @@
-## 获得單個文章 GET /v1/page/get/?id
+## 获得單個文章 GET /v1/pages/?id
 ### 请求
 這個id後臺暫時寫死給你
 
