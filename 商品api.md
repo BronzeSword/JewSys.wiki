@@ -1,4 +1,4 @@
-## 获得所有商品 GET /v1/product/get <bt>
+## 获得所有商品 GET /v1/products  <s>
 ### 请求
 #### 参数
 <pre>
@@ -58,7 +58,7 @@ next_token string  可缺省 缺省为第一页。有值为下一頁。
 }
 </pre>
 
-## 获得單個商品 GET /v1/product/get/:id
+## 获得單個商品 GET /v1/products/:id
 ### 响应
 #### 参数
 ```json {
